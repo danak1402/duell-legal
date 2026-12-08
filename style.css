@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Oswald:wght@700&display=swap');
+@import url('fonts.css');
 :root{--desk:#D9D3C5;--paper:#FBFAF6;--ink:#1E1B16;--mute:#5E584D}
 *{box-sizing:border-box}
 body{margin:0;background:var(--desk);color:var(--ink);font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:15px;line-height:1.6}
